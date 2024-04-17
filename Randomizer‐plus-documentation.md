@@ -1,3 +1,5 @@
-# Randomizer-plus
-
 ## functionalities
+    - randomAge();
+    - randomCity();
+    - randomLastname();
+    - randomName();
