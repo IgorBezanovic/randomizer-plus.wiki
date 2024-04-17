@@ -1,5 +1,9 @@
 ## functionalities
-    - randomAge();
-    - randomCity();
-    - randomLastname();
-    - randomName();
+
+### - randomAge();
+
+### - randomCity();
+
+### - randomLastname();
+
+### - randomName();
