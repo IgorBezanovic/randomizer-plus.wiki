@@ -1,1 +1,1 @@
-Author
+Contact author: igorbezanovic@gmail.com
