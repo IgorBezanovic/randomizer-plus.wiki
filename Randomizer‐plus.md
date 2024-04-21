@@ -26,6 +26,13 @@
     console.log(city);
 ```
 
+### - randomColor();
+```
+    // Generates a random color in HEX format.
+    const color = randomColor();
+    console.log(color);
+```
+
 ### - randomDayOfWeek();
 ```
     // Generates a random day of week.
